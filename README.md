@@ -1,5 +1,5 @@
-# DesireThings.github.io
+# Rysarrie.github.io
 
-Personal landing and links page for **Remi / Ashley** ([@DesireThings](https://github.com/DesireThings)).
+Personal landing and links page for **Rysarrie** ([@Rysarrie](https://github.com/Rysarrie)).
 
-Live site: [https://desirethings.github.io](https://desirethings.github.io)
+Live site: [https://rysarrie.github.io](https://rysarrie.github.io)
